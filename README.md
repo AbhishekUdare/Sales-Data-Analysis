@@ -16,7 +16,7 @@ An interactive **Sales Data Analysis Dashboard** built using Python, Pandas, Mat
 - 📊 Interactive Data Visualization
 ## 📸 Dashboard Preview
 
-![Sales Dashboard](screenshots/sales-dashboard.png.png)
+![Sales Dashboard](screenshots/sales-dashboard.png)
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
