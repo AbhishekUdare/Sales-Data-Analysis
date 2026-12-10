@@ -14,7 +14,9 @@ An interactive **Sales Data Analysis Dashboard** built using Python, Pandas, Mat
 - 🎛️ Interactive Filters for Region and Category
 - 📥 Download Sales Reports in CSV Format
 - 📊 Interactive Data Visualization
+## 📸 Dashboard Preview
 
+![Sales Dashboard](screenshots/sales-dashboard.png.png)
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
